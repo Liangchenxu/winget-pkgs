@@ -6,18 +6,18 @@ PackageVersion: master
 InstallerType: nullsoft
 UpgradeBehavior: install
 ProductCode: ktuberling
-ReleaseDate: 2026-11-03
+ReleaseDate: 2026-11-23
 Installers:
 - Architecture: x64
   Scope: user
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/ktuberling/master/windows/ktuberling-master-1056-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 169961A49E9016CFAAEC33CA5FED4CB6DC787160D0EE2CF674A26483BE70038D
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/ktuberling/master/windows/ktuberling-master-1074-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: 41501A185E3AAD3EC9323677BFD26E135B1CADB24A59FA4CADCDF17517CA918F
   InstallerSwitches:
     Custom: /CurrentUser
 - Architecture: x64
   Scope: machine
-  InstallerUrl: https://cdn.kde.org/ci-builds/games/ktuberling/master/windows/ktuberling-master-1056-windows-cl-msvc2022-x86_64.exe
-  InstallerSha256: 169961A49E9016CFAAEC33CA5FED4CB6DC787160D0EE2CF674A26483BE70038D
+  InstallerUrl: https://cdn.kde.org/ci-builds/games/ktuberling/master/windows/ktuberling-master-1074-windows-cl-msvc2022-x86_64.exe
+  InstallerSha256: 41501A185E3AAD3EC9323677BFD26E135B1CADB24A59FA4CADCDF17517CA918F
   InstallerSwitches:
     Custom: /AllUsers
 ManifestType: installer
