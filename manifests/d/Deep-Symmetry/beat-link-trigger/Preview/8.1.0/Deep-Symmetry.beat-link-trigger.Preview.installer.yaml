@@ -1,4 +1,4 @@
-# Automatically updated by the winget bot at 2026/Nov/02
+# Automatically updated by the winget bot at 2026/Dec/12
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: Deep-Symmetry.beat-link-trigger.Preview
@@ -22,6 +22,6 @@ InstallationMetadata:
 Installers:
 - Architecture: x64
   InstallerUrl: https://github.com/Deep-Symmetry/beat-link-trigger/releases/download/latest-preview/Beat-Link-Trigger-8.1.0-Preview-Win64.msi
-  InstallerSha256: D76D6E31841D7EBB941AFB9B9162F84F46838DFA042DE8BA429E9C64162C6AAC
+  InstallerSha256: D174B6962585C9C359F6BB48757B2A9CAB6724269A64E4D1A64D924564795C01
 ManifestType: installer
 ManifestVersion: 1.28.0
